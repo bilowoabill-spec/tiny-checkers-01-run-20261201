@@ -1,0 +1,1 @@
+Build the strongest checkers engine in 4 KB of Python: bitboard move generation with compulsory captures and multi-jumps, alpha-beta search with a transposition table and capture quiescence to a fixed node budget, and a material plus piece-square evaluation.
